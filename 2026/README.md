@@ -12,13 +12,19 @@ My solutions for Advent of Code 2026 in Python. I solve fast first (results in m
 ## Solution Approaches by Day
 
 ### Day 1
-**Part 1:** Counter for freq count.
-**Part 2:** Top/bottom-N freq selection.
+- **Part 1:** Counter for freq count.
+- **Part 2:** Top/bottom-N freq selection.
 
 ---
 
 ### Day 2
-**Part 1:** Modular distance on a cycle.
-**Part 2:** Reorder string to always go farthest. Order `rvbgyo` just zigzags back and forth, so we sort string with this key and go greedy!!
+- **Part 1:** Modular distance on a cycle.
+- **Part 2:** Reorder string to always go farthest. Order `rvbgyo` just zigzags back and forth, so we sort string with this key and go greedy!!
+
+---
+
+### Day 3
+- **Part 1:** square detection in grid
+- **Part 2:** rotate + square detection
 
 ---
