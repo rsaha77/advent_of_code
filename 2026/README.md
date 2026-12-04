@@ -28,3 +28,9 @@ My solutions for Advent of Code 2026 in Python. I solve fast first (results in m
 - **Part 2:** rotate + square detection
 
 ---
+
+### Day 4
+- **Part 1:** Shortest repeating period of a string with wildcards.
+- **Part 2:** Same technique, one big string.
+
+---
