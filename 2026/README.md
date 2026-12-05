@@ -34,3 +34,6 @@ My solutions for Advent of Code 2026 in Python. I solve fast first (results in m
 - **Part 2:** Same technique, one big string.
 
 ---
+
+### Day 5
+BFS!
