@@ -44,3 +44,11 @@ My solutions for Advent of Code 2026 in Python. I solve fast first (results in m
 ### Day 6
 - **Part 1:** BFS from a random corner to lay nodes on a grid, can find center from this grid.
 - **Part 2:** Try 8 orientations (4 rotations × 2 flips), pin node 1, verify with 2 and 3. Then return coords for 2026.
+
+---
+
+### Day 7
+- **Part 1:** DFS to fine SHOVEL's value
+- **Part 2:** find X using lstsq
+
+---
