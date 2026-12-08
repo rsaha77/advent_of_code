@@ -52,3 +52,9 @@ My solutions for Advent of Code 2026 in Python. I solve fast first (results in m
 - **Part 2:** find X using lstsq
 
 ---
+
+### Day 8
+- **Part 1:** Backward index tracing, chase each position through reversed copies back to the seed.
+- **Part 2:** Same technique, offset += 100 trillion.
+
+---
