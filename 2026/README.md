@@ -58,3 +58,10 @@ My solutions for Advent of Code 2026 in Python. I solve fast first (results in m
 - **Part 2:** Same technique, offset += 100 trillion.
 
 ---
+
+### Day 9
+- **Part 1:** Constraint propagation, we classify directions as must/can't/maybe, then eliminate invalid pipe shapes.
+- **Part 2:** Backtracking with premature loop detection.. fill all tiles into one closed loop.
+
+---
+
